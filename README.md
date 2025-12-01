@@ -11,11 +11,10 @@
 
 ### 👨‍💻 About Me
 
-Frontend Developer with **+2 years of experience** building scalable and modular web applications. Specialized in **React.js** ecosystem with a strong focus on clean code, reusability, and performance optimization.
+Frontend Developer with **+2 years of experience** building scalable and modular web applications. Specialized in **React.js** ecosystem with a strong focus on clean code, reusability, and performance optimization. AI-Assisted Development with a Human-in-the-loop approach to accelerate development without compromising quality.
 
-- 🔭 Currently working at **[Exploration & Discovery Technologies](https://exploration.mx/)**
-- 🌱 Learning **React Native, Docker & Python**
-- 💡 Passionate about **UI/UX, modern architectures & best practices**
+- 🌱 Learning **Nest.js, Docker & Python**
+- 💡 Passionate about **AI, modern architectures, & best practices**
 - 📍 Based in **Buenos Aires, Argentina**
 
 ---
@@ -86,9 +85,9 @@ Frontend Developer with **+2 years of experience** building scalable and modular
   <a href="mailto:josemcentenoc@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://josemcmw.github.io/" target="_blank">
+  <!-- <a href="https://josemcmw.github.io/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
-  </a>
+  </a> -->
 </p>
 
 ---
