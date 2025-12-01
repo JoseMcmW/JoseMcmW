@@ -13,8 +13,8 @@
 
 Frontend Developer with **+2 years of experience** building scalable and modular web applications. Specialized in **React.js** ecosystem with a strong focus on clean code, reusability, and performance optimization. AI-Assisted Development with a Human-in-the-loop approach to accelerate development without compromising quality.
 
-- 🌱 Learning **Nest.js, Docker & Python**
-- 💡 Passionate about **AI, modern architectures, & best practices**
+- 🌱 Learning **React Native, Docker & Python**
+- 💡 Passionate about **UI/UX, modern architectures & best practices**
 - 📍 Based in **Buenos Aires, Argentina**
 
 ---
@@ -55,12 +55,16 @@ Frontend Developer with **+2 years of experience** building scalable and modular
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=josemcmw&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=josemcmw&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=josemcmw&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=josemcmw&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=josemcmw&theme=tokyonight" alt="Profile Details"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=josemcmw&theme=tokyonight" alt="Repos per Language" height="180"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=josemcmw&theme=tokyonight" alt="Most Commit Language" height="180"/>
 </p>
 
 ---
@@ -85,9 +89,13 @@ Frontend Developer with **+2 years of experience** building scalable and modular
   <a href="mailto:josemcentenoc@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <!-- <a href="https://josemcmw.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
-  </a> -->
+  <a href="https://wa.me/5491137857337" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+  </a>
+</p>
+
+<p align="center">
+  🚧 <i>Portfolio coming soon...</i> 🚧
 </p>
 
 ---
