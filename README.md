@@ -1,105 +1,124 @@
-<h1 align="center">Hi 👋, I'm Jose Centeno</h1>
-<h3 align="center">Frontend Developer from Buenos Aires, Argentina 🇦🇷</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=josemcmw&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <a href="https://linkedin.com/in/josemcentenoc"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:josemcentenoc@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Jose%20Centeno&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" alt="Jose Centeno" />
 
----
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Frontend+Engineer;React+%C2%B7+TypeScript+%C2%B7+React+Native;AI-assisted+development" alt="Frontend Engineer" />
 
-### 👨‍💻 About Me
+🟢 **Open to frontend opportunities** · Buenos Aires (UTC-3)
 
-Frontend Developer with **+2 years of experience** building scalable and modular web applications. Specialized in **React.js** ecosystem with a strong focus on clean code, reusability, and performance optimization. AI-Assisted Development with a Human-in-the-loop approach to accelerate development without compromising quality.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/josemcentenoc)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josemcentenoc@gmail.com)
 
-- 🌱 Learning **React Native, Docker & Python**
-- 💡 Passionate about **UI/UX, modern architectures & best practices**
-- 📍 Based in **Buenos Aires, Argentina**
+</div>
 
----
+## 👨‍💻 About me
 
-### 🛠️ Tech Stack
+Frontend Engineer with 3+ years of experience building web and mobile apps.
+
+- ⚡ **Performance**: efficient state and data management
+- 🧩 **Architecture**: modular, reusable and tested components
+- 🤖 **AI-assisted workflows**: faster delivery, with human review
+
+## 🛠️ Tech stack
+
+<div align="center">
 
 **Frontend**
 
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Zustand](https://img.shields.io/badge/-Zustand-433E38?style=flat-square&logo=react&logoColor=white)
-![SCSS](https://img.shields.io/badge/-SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,vite,tailwind,sass,redux,html,css" alt="React, TypeScript, JavaScript, Next.js, Vite, Tailwind CSS, Sass, Redux, HTML, CSS" />
 
-**Backend**
+**Backend & data**
 
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql" alt="Node.js, Express, PostgreSQL, MySQL" />
 
-**Tools & DevOps**
+**Quality & delivery**
 
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Jira](https://img.shields.io/badge/-Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,jest,vitest,sentry,aws,azure" alt="Git, GitHub, GitHub Actions, Docker, Jest, Vitest, Sentry, AWS, Azure" />
 
----
+**Also:** React Native (Expo) · TanStack Query · Zustand · React Hook Form · Zod · shadcn/ui · Hono · Playwright · Claude Code · Cursor
 
-### 📊 GitHub Stats
+</div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=josemcmw&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+## 🧱 What I'm building
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=josemcmw&theme=tokyonight" alt="Profile Details"/>
-</p>
+### 📦 [Reusable Components](https://github.com/JoseMcmW/reusable-components)
+My library of ready-to-copy components, built to speed up the progress of my own projects. More components are on the way.
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=josemcmw&theme=tokyonight" alt="Repos per Language" height="180"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=josemcmw&theme=tokyonight" alt="Most Commit Language" height="180"/>
-</p>
+> **🔐 Auth Login** (available now)
+> Email and password plus Google sign-in, email verification and password recovery, cookie sessions, CSRF protection, rate limiting and basic roles.
+>
+> `React` `TypeScript` `Vite` `Tailwind CSS` `TanStack Query` `Zod` `NestJS` `Prisma` `PostgreSQL` `Docker` `Vitest` `Playwright`
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🚀 Featured Projects
+### 💰 Mis Finanzas
+A personal finance product that I plan to launch publicly with paid tiers, as some features will use AI.
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**GP-TEST**](https://github.com/JoseMcmW/GP-TEST) | Practice project with TypeScript, React, Redux & Context | `TypeScript` `React` `Redux` |
-| [**Shop-Connect**](https://github.com/JoseMcmW/Shop-Connect) | E-commerce platform for shoe sales (Team project) | `React` `Node.js` `PostgreSQL` |
-| [**Gastos App**](https://github.com/JoseMcmW/gastos-front) | Expense tracking application | `React` `Node.js` `Express` |
-| [**Users Next.js**](https://github.com/JoseMcmW/users-nextjs) | User management app with Next.js | `Next.js` `React` |
+`React` `TypeScript` `Vite` `Tailwind CSS` `shadcn/ui` `TanStack Query` `React Hook Form` `Zod` `NestJS` `Prisma` `PostgreSQL` `Tesseract.js (OCR)` `Docker` `Vitest` `Playwright`
 
----
+🔒 *Private repository: product in development.*
 
-### 📫 Let's Connect
+</td>
+<td width="50%" valign="top">
 
-<p align="center">
-  <a href="https://linkedin.com/in/josemcentenoc" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:josemcentenoc@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://wa.me/5491137857337" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-  </a>
-</p>
+### 🧠 Personal Brain
+My Obsidian knowledge base, where I collect improvements for my AI-assisted development workflow.
 
-<p align="center">
-  🚧 <i>Portfolio coming soon...</i> 🚧
-</p>
+`Obsidian` `Markdown` `MCP` `Git` `GitHub`
 
----
+🔒 *Private repository for security reasons.*
 
-<p align="center">
-  <i>"Building scalable solutions, one component at a time."</i>
-</p>
+</td>
+</tr>
+</table>
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🤖 [Robot Commander](https://github.com/JoseMcmW/robot-commander)
+Simulated robot driven by Spanish voice commands and real-time webcam object detection.
+
+`React` `TypeScript` `TensorFlow.js` `Gemini API`
+
+</td>
+<td width="33%" valign="top">
+
+### 👟 [Shop Connect](https://github.com/JoseMcmW/Shop-Connect)
+Shoe e-commerce built as a bootcamp team project: filters, cart, payments and authentication.
+
+`React` `Node.js` `PostgreSQL`
+
+</td>
+<td width="33%" valign="top">
+
+### 🔎 [Pokémon App](https://github.com/JoseMcmW/pokemon-frontend)
+Individual full stack bootcamp project, with its own [REST API](https://github.com/JoseMcmW/pokemon-backend).
+
+`React` `Redux` `Express` `PostgreSQL`
+
+</td>
+</tr>
+</table>
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=josemcmw&theme=tokyonight" alt="Contribution history" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=josemcmw&theme=tokyonight" alt="Languages by repository" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=josemcmw&theme=tokyonight" alt="Languages by commit" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoseMcmW/JoseMcmW/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/JoseMcmW/JoseMcmW/output/snake.svg" alt="Contribution snake" />
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" width="100%" alt="" />
